@@ -25,8 +25,10 @@ announcements:
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD candidate at the [College of Information and Computer Sciences, UMass Amherst](https://www.cics.umass.edu/), where I am advised by [David Jensen](https://people.cs.umass.edu/~jensen/) and [Scott Niekum](https://people.cs.umass.edu/~sniekum/). My research focuses on developing principled tools grounded in *causal reasoning* for explaining and evaluating complex AI systems, including large language models (LLMs) and reinforcement learning agents. 
+I am a PhD candidate at the [College of Information and Computer Sciences, UMass Amherst](https://www.cics.umass.edu/), where I am advised by [David Jensen](https://people.cs.umass.edu/~jensen/) and [Scott Niekum](https://people.cs.umass.edu/~sniekum/). I study the causal foundations of interpretability and evaluation for AI systems, including large language models and agents.
 
-In particular, I focus on problems where *subjective human judgments* play a central role, including mechanistic interpretability in neural networks, evaluating LLM outputs, blame and responsibility attribution, and alignment with human social norms. These domains are often difficult to model using conventional statistical approaches in causality and machine learning: human judgments are shaped by implicit expectations, context-sensitive reasoning, and the tendency to highlight some causes over others based on agreed-upon social norms. 
+My work treats interpretability and evaluation as controlled experiments on AI systems. In particular, I examine the assumptions and limitations of widely used methods, which counterfactual questions they can precisely answer, and how to design experiments for the ones they can't. I apply this approach to steering model behavior, tracing how behaviors emerge during training, and building agents that run experiments of their own. 
 
-By developing methods grounded in scientific rigor and the human values that guide real-world decision-making, I aim to enable *reliable evaluation* and *responsible governance* of AI systems.
+Ultimately, I want evaluation and safety certification for AI systems to meet the standards of evidence we already expect in fields like medicine, with interpretability as the science that gets us there.
+
+**I am looking for research internships for summer 2027, and expect to graduate by the end of 2027.**
