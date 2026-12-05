@@ -27,7 +27,7 @@ announcements:
 
 I am a PhD candidate at the [College of Information and Computer Sciences, UMass Amherst](https://www.cics.umass.edu/), where I am advised by [David Jensen](https://people.cs.umass.edu/~jensen/) and [Scott Niekum](https://people.cs.umass.edu/~sniekum/). I study the causal foundations of interpretability and evaluation for AI systems, including large language models and agents.
 
-My work treats interpretability and evaluation as controlled experiments on AI systems. In particular, I examine the assumptions and limitations of widely used methods, which counterfactual questions they can precisely answer, and how to design experiments for the ones they can't. I apply this approach to steering model behavior, tracing how behaviors emerge during training, and building agents that run experiments of their own. 
+Grounded in causal inference, my work treats interpretability and evaluation as controlled experiments on AI systems. In particular, I examine the assumptions and limitations of widely used methods, which counterfactual questions they can precisely answer, and how to design experiments for the ones they can't. I apply this approach to steering model behavior, tracing how behaviors emerge during training, and building agents that run experiments of their own. 
 
 Ultimately, I want evaluation and safety certification for AI systems to meet the standards of evidence we already expect in fields like medicine, with interpretability as the science that gets us there.
 
