@@ -31,4 +31,5 @@ Grounded in causal inference, my work treats interpretability and evaluation as 
 
 Ultimately, I want evaluation and safety certification for AI systems to meet the standards of evidence we already expect in fields like medicine, with interpretability as the science that gets us there.
 
-**I am looking for research internships for summer 2027, and expect to graduate by the end of 2027.**
+I am looking for research internships for summer 2027, and expect to graduate by the end of 2027.
+{: .availability}

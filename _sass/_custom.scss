@@ -72,6 +72,13 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
   font-weight: var(--body-weight);
 }
 
+// Home: availability line in the accent. Semibold so it doesn't read as a link (links stay at body weight).
+
+.availability {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
+
 // Home: news
 
 .news table {
