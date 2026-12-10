@@ -143,10 +143,12 @@
       {% endif %}
     </div>
 
-    <!-- Venue: the readable `venue` field (e.g. "NeurIPS Workshop on Mechanistic Interpretability"), else journal/booktitle -->
+    <!-- Venue: the readable `venue` field (e.g. "NeurIPS Workshop on Mechanistic Interpretability"), else journal/booktitle;
+         `highlight` (e.g. "Spotlight", "Oral") follows it in semibold -->
     {% assign venue = entry.venue | default: entry.journal | default: entry.booktitle | default: entry.school %}
     <div class="periodical">
       <em>{{ venue }}</em>
+      {%- if entry.highlight %}<span class="sep">·</span><span class="venue-highlight">{{ entry.highlight }}</span>{% endif %}
       {%- if compact and entry.year %}<span class="sep">·</span>{{ entry.year }}{% endif %}
       {%- if entry.note %}<span class="sep">·</span>{{ entry.note }}{% endif %}
       {%- if compact and citations_link != '' %}<span class="sep">·</span>{{ citations_link }}{% endif -%}

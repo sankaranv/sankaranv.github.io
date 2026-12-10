@@ -751,6 +751,12 @@ footer.sticky-bottom {
         .sep {
           margin: 0 0.45em;
         }
+
+        // stays in the line's grey (inherit overrides the global span colour); weight alone marks it
+        .venue-highlight {
+          color: inherit;
+          font-weight: 600;
+        }
       }
 
       .author {

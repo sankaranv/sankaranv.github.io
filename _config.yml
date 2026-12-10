@@ -298,6 +298,7 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     venue,
+    highlight,
     abstract,
     additional_info,
     altmetric,
