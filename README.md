@@ -11,7 +11,13 @@ Restart `bin/preview` after editing `_config.yml`.
 
 ## Citation counts
 
-"cited by N" links read `_data/citations.yml`. The deploy workflow refreshes it from Google Scholar on every push and every Monday, and commits it when the counts change. If Scholar blocks the CI runner, the last saved counts stay up. To refresh by hand, run `bin/update-citations` and commit the file.
+"cited by N" links read `_data/citations.yml`. Google Scholar usually blocks CI runners, so the counts are refreshed on your machine before every push by a git hook. Enable it once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+When the counts changed, the hook commits them and stops the push; run `git push` again to send both. If Scholar can't be reached, the push goes ahead with the saved counts. The deploy workflow also tries a refresh on every push and every Monday. To refresh by hand, run `bin/update-citations` and commit the file.
 
 ## Kolam
 

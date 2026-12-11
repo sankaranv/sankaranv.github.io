@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Refresh Google Scholar citation counts before every push. Scholar blocks CI runners
+# but usually answers a laptop, so the counts are fetched here and committed.
+# A commit made inside pre-push is not part of the push already under way, so when the
+# counts changed this commits them and stops the push; pushing again sends both.
+# If Scholar is unreachable, the push goes ahead with the committed counts.
+cd "$(git rev-parse --show-toplevel)" || exit 0
+
+if ! bin/update-citations >/dev/null 2>&1; then
+  echo "pre-push: could not reach Google Scholar; pushing with the committed citation counts." >&2
+  exit 0
+fi
+
+if git diff --quiet -- _data/citations.yml; then
+  exit 0
+fi
+
+git commit --quiet -m "Update citation counts" -- _data/citations.yml
+echo "pre-push: citation counts changed and were committed ($(git rev-parse --short HEAD)). Run git push again." >&2
+exit 1

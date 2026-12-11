@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Refresh _data/citations.yml from the Google Scholar profile page.
-# CI runs this on every deploy and weekly (.github/workflows/jekyll.yml);
-# it exits non-zero when Scholar blocks the request, leaving the file untouched.
+# The pre-push hook (.githooks/pre-push) runs this before every push; CI also tries on
+# every deploy and weekly (.github/workflows/jekyll.yml), though Scholar usually blocks it.
+# It exits non-zero when Scholar blocks the request, leaving the file untouched.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 if command -v brew >/dev/null; then export PATH="$(brew --prefix ruby)/bin:$PATH"; fi
