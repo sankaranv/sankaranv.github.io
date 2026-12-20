@@ -1,3 +1,5 @@
 <div class="publications">
-  {% bibliography --group_by none --query @*[selected=true]* %}
+  {% comment %} Featured papers, top to bottom. nocite's return value would render as text, so it is captured and dropped. {% endcomment %}
+  {% capture discard %}{% nocite vaidyanathan2026curse vaidyanathan2026hydra thakur2024judging chandra2026hierarchical %}{% endcapture %}
+  {% bibliography --group_by none --cited_in_order --clear %}
 </div>

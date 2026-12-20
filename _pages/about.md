@@ -11,7 +11,7 @@ profile:
   #   <div style="text-align: center;">
   #     <p>sankaran@cs.umass.edu</p>
   #   </div>
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes the papers listed, in order, in _includes/selected_papers.liquid
 social: true # includes social icons at the bottom of the page
 
 announcements:
