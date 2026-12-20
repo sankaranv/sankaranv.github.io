@@ -58,6 +58,9 @@ ninja.data = [{
           section: "News",},{id: "news-the-curse-of-multiple-mediators-hidden-interaction-effects-in-activation-patching-was-accepted-as-a-spotlight-paper-at-neurips-2026-see-you-in-sydney",
           title: 'The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching was accepted...',
           description: "",
+          section: "News",},{id: "news-slaying-the-hydra-interaction-aware-circuit-discovery-in-language-models-and-hierarchical-experimentalist-agents-were-accepted-at-iclr-2027-see-you-in-san-francisco",
+          title: 'Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models and Hierarchical Experimentalist Agents...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
